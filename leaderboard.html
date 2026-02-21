@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/leaderboard.css">
+</head>
+
+<body>
+    <div class="main">
+        <h1>Student Quiz & Leaderboard</h1>
+        <div class="name">
+            <input type="text" placeholder="enter your name">
+            <button onclick="startquiz()">start quiz</button>
+            <div id="quiz" class="hidden"></div>
+            <h3 id="result"></h3>
+
+            <div class="Leaderboard-hidden" id="Leaderboard">
+                <h3> Leaderboard</h3>
+                <ul id="leaderboardlist"></ul>
+
+                <button onclick="showtopper()">Show topper</button>
+                <button onclick="showall()">Show all</button>
+                <button ondblclick="showAnalytics()">show Analytics</button>
+            </div>
+        </div>
+
+        <div class="analytics hidden" id="analytics"></div>
+    </div>
+
+    <script src="student quiz.js"></script>
+</body>
+
+
+
+</html>

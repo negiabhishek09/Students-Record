@@ -1,0 +1,46 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Student Records</title>
+</head>
+
+<body>
+    <div class="destination-container">
+        <h1>Student Records</h1>
+
+        <form class="destination-form" id="studentForm">
+            <div class="form-group">
+                <label for="name" class="label">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="subject" class="label">Subject:</label>
+                <input type="text" id="subject" name="subject" placeholder="Enter your subject" required>
+            </div>
+
+            <button type="submit" class="button">Submit</button>
+        </form>
+
+        <div class="search-section">
+            <h2>Search Records</h2>
+            <div class="search-bar">
+                <label for="searchInput" class="label">Search:</label>
+                <input type="text" id="searchInput" name="search" placeholder="Search by name or subject">
+                <button type="button" id="searchBtn" class="button">Search</button>
+            </div>
+        </div>
+
+        <div class="record-list" id="recordList">
+            <!-- Records will be displayed here -->
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html> 
